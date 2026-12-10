@@ -1,5 +1,7 @@
 # A.S.K. Akademie für Sicherheit & Kommunikation – Website
 
+> Hinweis: Adresse, Telefonnummer und weitere Kontaktdaten auf der Seite sind Beispieldaten.
+
 Responsive Unternehmenswebseite für ein Weiterbildungsinstitut aus Duisburg. Das Institut bietet Kurse für die Sicherheitsbranche an, zum Beispiel die Vorbereitung auf die Sachkundeprüfung nach §34a GewO.
 
 **Live-Demo:** https://serhatoezd.github.io/ask-sicherheit/
@@ -13,7 +15,6 @@ Responsive Unternehmenswebseite für ein Weiterbildungsinstitut aus Duisburg. Da
 - **Bild-Slider** auf der Startseite und **aufklappbare Kursdetails** auf der Kursseite
 - **Kontaktformular**, das Anfragen per E-Mail weiterleitet, ohne eigenen Server
 - **WhatsApp-Button** für die schnelle Kontaktaufnahme
-- **Broschüre zum Download** (PDF)
 - Rechtliche Pflichtseiten (Impressum, Datenschutzerklärung)
 
 ![Kursseite](docs/kurse.png)
@@ -39,8 +40,7 @@ ask-sicherheit/
 ├── datenschutz.html
 ├── css/style.css       # Eigene Styles
 ├── assets/
-│   ├── images/         # Bilder (für das Web verkleinert)
-│   └── docs/           # Broschüre als PDF
+│   └── images/         # Bilder (für das Web verkleinert)
 └── docs/               # Screenshots für diese README
 ```
 
