@@ -1021,3 +1021,37 @@ img {
 .navbar-toggler-icon {
   background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%28255, 255, 255, 0.9%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
 }
+
+/* Hinweise für das Beispielprojekt */
+.beispiel-hinweis {
+  display: inline-block;
+  margin-top: 0.5rem;
+  opacity: 0.8;
+}
+
+.beispiel-label {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #6c757d;
+  margin-bottom: 1rem;
+}
+
+.bild-hinweis {
+  font-size: 0.8rem;
+  color: var(--ask-text-light);
+  margin-top: 0.5rem;
+}
+
+.form-meldung {
+  margin-top: 1rem;
+  font-weight: 600;
+}
+
+.form-meldung.erfolg {
+  color: #1e7e34;
+}
+
+.form-meldung.fehler {
+  color: #b02a37;
+}

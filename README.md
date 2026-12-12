@@ -1,10 +1,10 @@
-# A.S.K. Akademie für Sicherheit & Kommunikation – Website
+# Website für eine Sicherheitsakademie (Beispielprojekt)
 
-> Hinweis: Adresse, Telefonnummer und weitere Kontaktdaten auf der Seite sind Beispieldaten.
+> **Hinweis:** Dies ist ein Übungs- und Portfolio-Projekt. Die „Muster-Akademie für Sicherheit“ ist eine fiktive Firma; Name, Logo, Adresse, Kontaktdaten und Bewertungen sind erfunden. Die Personenfotos sind KI-generiert.
 
-Responsive Unternehmenswebseite für ein Weiterbildungsinstitut aus Duisburg. Das Institut bietet Kurse für die Sicherheitsbranche an, zum Beispiel die Vorbereitung auf die Sachkundeprüfung nach §34a GewO.
+Responsive Unternehmenswebseite für ein fiktives Weiterbildungsinstitut aus Duisburg. Das Institut bietet Kurse für die Sicherheitsbranche an, zum Beispiel die Vorbereitung auf die Sachkundeprüfung nach §34a GewO.
 
-**Live-Demo:** https://serhatoezd.github.io/ask-sicherheit/
+**Live-Demo:** https://serhatoezd.github.io/sicherheitsakademie-website/
 
 ![Startseite](docs/startseite.png)
 
@@ -13,7 +13,7 @@ Responsive Unternehmenswebseite für ein Weiterbildungsinstitut aus Duisburg. Da
 - **6 Seiten:** Startseite, Kurse, Über uns, Kontakt, Impressum und Datenschutz
 - **Responsive Design** für Smartphone, Tablet und Desktop (Bootstrap 5)
 - **Bild-Slider** auf der Startseite und **aufklappbare Kursdetails** auf der Kursseite
-- **Kontaktformular**, das Anfragen per E-Mail weiterleitet, ohne eigenen Server
+- **Kontaktformular** mit Prüfung der Pflichtfelder und Rückmeldung (im Beispiel wird nichts gesendet)
 - **WhatsApp-Button** für die schnelle Kontaktaufnahme
 - Rechtliche Pflichtseiten (Impressum, Datenschutzerklärung)
 
@@ -25,13 +25,13 @@ Responsive Unternehmenswebseite für ein Weiterbildungsinstitut aus Duisburg. Da
 |---|---|
 | Struktur | HTML5 |
 | Gestaltung | CSS3, Bootstrap 5 |
-| Kontaktformular | Formspree |
+| Kontaktformular | Vanilla JavaScript (Validierung, Rückmeldung) |
 | Hosting | GitHub Pages |
 
 ## Projektstruktur
 
 ```
-ask-sicherheit/
+sicherheitsakademie-website/
 ├── index.html          # Startseite
 ├── Kurse.html          # Kursübersicht
 ├── uber-uns.html       # Über das Institut
@@ -39,6 +39,7 @@ ask-sicherheit/
 ├── impressum.html
 ├── datenschutz.html
 ├── css/style.css       # Eigene Styles
+├── js/kontakt.js       # Kontaktformular (Beispiel, sendet nichts)
 ├── assets/
 │   └── images/         # Bilder (für das Web verkleinert)
 └── docs/               # Screenshots für diese README
@@ -49,8 +50,8 @@ ask-sicherheit/
 Die Seite ist rein statisch und braucht keinen Server:
 
 ```bash
-git clone https://github.com/serhatoezd/ask-sicherheit.git
-cd ask-sicherheit
+git clone https://github.com/serhatoezd/sicherheitsakademie-website.git
+cd sicherheitsakademie-website
 # index.html im Browser öffnen
 ```
 
